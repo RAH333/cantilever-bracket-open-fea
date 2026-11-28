@@ -1,4 +1,5 @@
 # cantilever-bracket-open-fea
+This exact 4-stage repository architecture (CadQuery → Gmsh → CalculiX → Python Verifier).
 ```
 cantilever-bracket-open-fea/
 ├── README.md                     # Technical overview, workflow diagram & CLI usage
