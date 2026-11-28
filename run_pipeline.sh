@@ -4,6 +4,7 @@ pip install -r requirements.txt
 set -e
 
 echo "=== Step 1: Generating Parametric STEP Geometry (CadQuery) ==="
+python cad/01_build_cad_for_android.py
 python cad/01_build_cad.py
 
 echo "=== Step 2: Generating Quadratic C3D10 Mesh (Gmsh) ==="
@@ -14,4 +15,5 @@ echo "=== Step 3: Running Static Structural FEA (CalculiX) ==="
 ccx fea/03_analysis
 
 echo "=== Step 4: Running Automated Engineering Verification Rubric ==="
+python verification/04_verify_results_android.py
 python verification/04_verify_results.py
