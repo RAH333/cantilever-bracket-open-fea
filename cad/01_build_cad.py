@@ -1,3 +1,6 @@
+"""
+Generates a parametric Aluminum 6061-T6 mounting bracket (120 mm × 60 mm × 15 mm) with mounting bolt holes and exports bracket.step.
+"""
 import cadquery as cq
 
 
