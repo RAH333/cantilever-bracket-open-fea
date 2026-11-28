@@ -5,6 +5,12 @@ peak Von Mises stress, and maximum vertical tip deflection pass all engineering 
 import os
 import cadquery as cq
 
+"""
+from parameters Import MATERIALS, ACTIVE_MATERIAL, VERIFICATION_LIMITS, PATHS
+# so changing ACTIVE_MATERIAL from "AL6061_T6" to "AISI_1045_STEEL" in parameters.py
+# automatically updates the mass and safety factor calculations.
+"""
+
 
 def verify_fea_pipeline(
     step_file: str = "bracket.step",
