@@ -1,3 +1,7 @@
+"""
+Reads the CAD volume from bracket.step and parses 03_analysis.dat to verify that mass,
+peak Von Mises stress, and maximum vertical tip deflection pass all engineering thresholds.
+"""
 import os
 import cadquery as cq
 
