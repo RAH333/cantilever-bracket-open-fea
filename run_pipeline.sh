@@ -1,3 +1,5 @@
+pip install cadquery
+pip install -r requirements.txt
 #!/usr/bin/env bash
 set -e
 
