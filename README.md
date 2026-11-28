@@ -18,3 +18,22 @@ cantilever-bracket-open-fea/
 └── verification/
     └── 04_verify_results.py      # Automated pass/fail rubric checker
 ```
+```
+cantilever-bracket-open-fea/
+├── README.md
+├── requirements.txt
+├── run_pipeline.sh
+├── parameters.py                        # NEW: Centralized config for geometry, materials & limits
+├── cad/
+│   └── 01_build_cad.py                  # UPDATED: Imports values from parameters.py
+├── mesh/
+│   └── 02_mesh_part.geo
+├── fea/
+│   └── 03_analysis.inp
+├── verification/
+│   └── 04_verify_results.py             # UPDATED: Imports limits from parameters.py
+└── examples/                            # NEW: Benchmark validation cases
+    ├── 01_cantilever_bracket.py         # Static bending & fillet stress check
+    ├── 02_plate_with_hole.py            # Uniaxial tension Kt ≈ 3.0 benchmark
+    └── 03_modal_beam_vibration.py       # CalculiX *FREQUENCY modal check
+```
