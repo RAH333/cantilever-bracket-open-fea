@@ -1,3 +1,7 @@
+// Imports bracket.step, generates a 3D second-order quadratic tetrahedral mesh (C3D10),
+saves the native Gmsh file (bracket.msh) for viewing in ParaView/Gmsh, and
+exports the CalculiX node/element file (mesh.inp).
+
 // Gmsh Geometry & Meshing Script (02_mesh_part.geo)
 SetFactory("OpenCASCADE");
 
