@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+set -e
+
+echo "=== Step 1: Generating Parametric STEP Geometry (CadQuery) ==="
+python cad/01_build_cad.py
+
+echo "=== Step 2: Generating Quadratic C3D10 Mesh (Gmsh) ==="
+gmsh mesh/02_mesh_part.geo -3 -order 2 -o mesh/bracket.msh
+gmsh mesh/02_mesh_part.geo -3 -order 2 -format inp -o mesh/mesh.inp
+
+echo "=== Step 3: Running Static Structural FEA (CalculiX) ==="
+ccx fea/03_analysis
+
+echo "=== Step 4: Running Automated Engineering Verification Rubric ==="
+python verification/04_verify_results.py
