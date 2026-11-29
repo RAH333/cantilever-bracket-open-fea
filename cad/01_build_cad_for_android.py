@@ -57,10 +57,13 @@ def generate_bracket_step():
             .edges("|Z")
             .fillet(GEOMETRY.get("fillet_radius_mm", 6.0))
         )
+        print(f"part = {part}")
         bolt_locations = [(15.0, -18.0), (15.0, 18.0)]
         part = part.faces(">Z").workplane().pushPoints(bolt_locations).hole(GEOMETRY.get("mounting_hole_dia_mm", 8.5))
+        print(f"part = {part}")
         part = part.faces(">Z").workplane().center(105.0, 0.0).hole(GEOMETRY.get("load_pin_dia_mm", 10.0))
-
+        print(f"part = {part}")
+        
         assert len(part.val().Solids()) == 1, "Geometry error: multiple disconnected solids!"
         os.makedirs(os.path.dirname(output_filename) or ".", exist_ok=True)
         cq.exporters.export(part, output_filename)
