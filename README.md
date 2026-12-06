@@ -24,15 +24,15 @@ cantilever-bracket-open-fea/
     ├── 02_plate_with_hole.py            # Uniaxial tension Kt ≈ 3.0 benchmark
     └── 03_modal_beam_vibration.py       # CalculiX *FREQUENCY modal check
 ```
-```
 # Install Gmsh, CalculiX (ccx), and Python inside Ubuntu:
+```
 apt update && apt upgrade -y
 apt install -y gmsh calculix-ccx python3 python3-pip git
+```
 # Verify Both Tools Installed Properly:
+```
 gmsh --version
 ccx -v
-
 chmod +x run_pipeline.sh
 ./run_pipeline.sh
-
 ```
